@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - Upload T-Shirt</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div id="login-section">
+    <h2>Admin Login</h2>
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="login()">Login</button>
+</div>
+
+<div id="admin-section" style="display:none;">
+    <h2>Upload / Edit T-Shirt</h2>
+    <input type="text" id="name" placeholder="T-Shirt Name">
+    <input type="number" id="price" placeholder="Price (₹)">
+    <input type="file" id="imageUpload" accept="image/*">
+    <button onclick="addOrUpdateProduct()">Save Product</button>
+
+    <h2>Manage Products</h2>
+    <div id="product-list"></div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
